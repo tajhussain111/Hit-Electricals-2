@@ -1,0 +1,5 @@
+{
+  "name": "Hit Electricals",
+  "description": "Premium electrical products and solutions in Patna. High-quality cables, switches, MCBs, and more.",
+  "requestFramePermissions": ["geolocation"]
+}
